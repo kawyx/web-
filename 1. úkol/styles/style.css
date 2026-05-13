@@ -1,0 +1,165 @@
+:root {
+    --black: #000000;
+    --white: #ffffff;
+    --grey: #c4c4c4;
+    --yellow: #f1a33e;
+
+}
+body {
+
+    background-color: var(--black);
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+    font-family: Arial, sans-serif;
+}
+.page {
+    margin:auto;
+    padding: 60px 80px;
+}
+.hero-section {
+    gap: 0;
+    margin-bottom: 100px;
+    display: flex;
+}
+h1 {
+
+    color: var(--white);
+    font-size: 46px;
+    margin-bottom: 20px;
+
+}
+h2 {
+    color: var(--white);
+    font-size: 38px;
+}
+h3 {
+    color: var(--white);
+}
+
+.service-title {
+
+}
+.services-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 40px;
+    gap: 40px;
+
+}
+.line {
+    width: 2px;
+    height: 80px;
+    background-color: var(--grey);
+    opacity: 0.8;
+}
+.service-section-right {
+    display: flex;
+    gap: 30px;
+
+}
+
+.services-heading {
+    width: 45%;
+}
+.services-intro {
+    padding-top: 10px;
+    width: 45%;
+}
+.service-icon {
+    background: var(--yellow);
+    width: 20px;
+    height: 20px;
+    padding: 10px;
+    border-radius: 150%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+ }
+p {
+    color: var(--white);
+}
+.hero-image-wrapper img {
+    display:grid;
+    width: 400px;
+    background: var(--grey);
+
+}
+
+.hero-box-text {
+    padding: 20px;
+    padding-top: 125px;
+    align-items: center;
+}
+
+.services-section {
+    margin-top: 30px;
+    display: block;
+}
+.services-section p {
+    padding-bottom: 20px;
+}
+.service-card {
+    display: flex;
+    gap: 20px;
+}
+.hero-box {
+    display: flex;
+    background: var(--yellow);
+}
+.services-grid{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+}
+.hero-text {
+    padding-right: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+.hero-section {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+    .hero-box-text {
+        padding: 40px;
+        display: flex;
+    }
+.hero-text {
+    min-width: 300px;
+}
+.hero-description {
+    max-width: 100%;
+}
+.services-grid {
+    flex-wrap: wrap;
+}
+.hero-image-wrapper img{
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.services-header {
+    align-items: center;
+}
+
+}
